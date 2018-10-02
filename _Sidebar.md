@@ -2,4 +2,5 @@
 
 New to the bot?  
 >  [Setting Up & Getting Online](https://github.com/tascord/OkayGoogle/wiki/Setting-up-the-bot)
->  Common Errors & Issues (Coming Soon)
+>  Common Errors & Issues
+>  Setting Up ServerData
