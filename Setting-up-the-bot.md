@@ -14,7 +14,7 @@ Hold Control + Shift and Right Click, then click either "Open command window her
 ### Step 4 - Creating A Bot Account:
 Go to the [Discord Developer Portal](https://discordapp.com/developers/applications/). Click the "Create An Application" button. Put the bots name in the "Name" text box and Add an avatar by clicking the "MA" text thingo. After your done naming and icon-ing your bot, click the "Bot" button under settings on the left. Click "Add Bot" agree to the confirmation that pops up. Keep this window open, we'll need it in a sec.
 
-### Step 5 - Youtupe API Keys: 
+### Step 5 - Youtube API Keys: 
 Yeet over to [The Google API Console](https://console.developers.google.com). Click the "Create A Project" dropdown, then "New Project". Name your project accordingly to the bot then continue. Now click the "Enable API's And Services" button. Search for "Youtube Data" and click on "YouTube Data API v3". Click "Enable" and wait a sec for it to be added. Once its been added, you should see a "Create Credentials" button, click it. Fill in the following data:
 * Which API are you using? | YouTube Data API v3
 * Where will you be calling the API from? | Other non-Ui
