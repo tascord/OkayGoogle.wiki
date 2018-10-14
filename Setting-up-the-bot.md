@@ -21,11 +21,15 @@ Yeet over to [The Google API Console](https://console.developers.google.com). Cl
 Then click "What Credentials Do I Need". Keep this window open as well.
 
 ### Step 6 - Filling In Data And Running The Bot:
-Okay, time to enter in all the data you need for the bot. Open the console asking for an OwnerID. Open up discord and go to Settings > Appearance. Scroll down and enable "Developer Mode". Then, send a message (anywhere, it doesn't matter) and right click on your name. Click "Copy ID", go back to the console and right click. It should've entered a string of numbers. If it isn't prompting you for another question hit enter. For the bot prefix, enter in a prefix you want. The prefix is what you type before a command, so that the bot interprets it as a command. For example if you put in "!" if you wanted to run the help command you'd write "!help". This **CANNOT** have a space in it. Once entered, hit enter and go back to the "Discord Developer Portal" which you should still have open. Click "Copy" under the token header. Go back to the console and right click, once again, if it doesn't automatically ask the next question, hit enter. For the bot secret, go back to the developer portal and click "General Information" on the left. Click "Copy" under "Client Secret". Same deal as before, go to the console, right click, enter if it doesn't give you a new question. For the YouTube API Key, go back to the Google dev console, copy the API Key and enter it in to the console. Hit enter and your done, finally. Simply run "node okaygoogle.js" and the bot will start running.
+Okay, time to enter in all the data you need for the bot. Open the console asking for an OwnerID. Open up discord and go to Settings > Appearance. Scroll down and enable "Developer Mode". Then, send a message (anywhere, it doesn't matter) and right click on your name. Click "Copy ID", go back to the console and right click. It should've entered a string of numbers. If it isn't prompting you for another question hit enter. For the bot prefix, enter in a prefix you want. The prefix is what you type before a command, so that the bot interprets it as a command. For example if you put in "!" if you wanted to run the help command you'd write "!help". This **CANNOT** have a space in it. Once entered, hit enter and go back to the "Discord Developer Portal" which you should still have open. Click "Copy" under the token header. Go back to the console and right click, once again, if it doesn't automatically ask the next question, hit enter. For the YouTube API Key, go back to the Google dev console, copy the API Key and enter it in to the console. You should now be asked if you want to use the admin dashboard, if you do skip to the next step now, otherwise hit enter and your done. Simply run "node okaygoogle.js" and the bot will start running.
+
+### Admin Dashboard - Optional
+To get the admin dashboard running, simply fill in the following data to the prompt after following the above steps.
+
 
 ### FFmpeg (Music Bot)
 To use the music function of the bot, install FFmpeg.
 
 FFmpeg Install Tutorials
-* [WikiHow](https://www.wikihow.com/Install-FFmpeg-on-Windows)
+* [WikiHow](https://www.wikihow.com/Install-FFmpeg-on-Windows)  
 Note: if you don't have FFmpeg installed, the bot will crash if you try and run a music command.
